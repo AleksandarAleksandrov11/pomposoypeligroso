@@ -126,8 +126,8 @@ test('texto de WhatsApp tras enviar', () => {
   assert.match(err, /no se ha enviado/);
   assert.match(err, /\+34612345678/);
   assert.match(err, /De 40 a 49/);
-  const link = whatsappLink('34644117740', 'Hola, ñ & más');
-  assert.equal(link, 'https://wa.me/34644117740?text=Hola%2C%20%C3%B1%20%26%20m%C3%A1s');
+  const link = whatsappLink('34711525016', 'Hola, ñ & más');
+  assert.equal(link, 'https://wa.me/34711525016?text=Hola%2C%20%C3%B1%20%26%20m%C3%A1s');
   assert.ok(!/claude|\bIA\b/i.test(whatsappMessage(base)));
 });
 

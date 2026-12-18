@@ -13,11 +13,11 @@ export const SITE = {
   /** URL del Web App de Google Apps Script (termina en /exec). */
   formEndpoint: 'https://script.google.com/macros/s/AKfycbzFifMV_tthy36EBoAiqkljf6n8xunkG4TyZTqCabP8pXFZeCMt_HQMnT_NXx9HrFlD/exec',
   /** WhatsApp que atiende los leads, en formato internacional sin + ni espacios. Confirmado. */
-  whatsappNumber: '34644117740',
+  whatsappNumber: '34711525016',
   whatsappMessage: 'Hola, vengo de la web de Pomposo y Peligroso y quiero información.',
   /** Teléfono. En la web solo se muestra como texto (páginas legales y /gracias), nunca como enlace. */
-  phoneDisplay: '+34 644 11 77 40',
-  phoneHref: 'tel:+34644117740',
+  phoneDisplay: '+34 711 52 50 16',
+  phoneHref: 'tel:+34711525016',
   /** Email e Instagram: solo como texto en las páginas legales y en el JSON-LD de la portada. */
   email: 'info@themonkeyscommunity.com',
   instagram: 'https://www.instagram.com/pomposoypeligrosotmc/',

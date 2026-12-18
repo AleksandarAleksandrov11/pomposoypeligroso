@@ -4,7 +4,7 @@ import { setup, chooseCookies, fillForm, submit, fbqEvents, isMobileProject } fr
 
 const WA_TEXT =
   'Hola, soy María José. Acabo de rellenar el formulario de Pomposo y Peligroso. Edad: De 30 a 39. Experiencia: Nunca he entrenado. Cuándo quiero empezar: Esta semana. Quiero información sobre el programa.';
-const WA_URL = `https://wa.me/34644117740?text=${encodeURIComponent(WA_TEXT)}`;
+const WA_URL = `https://wa.me/34711525016?text=${encodeURIComponent(WA_TEXT)}`;
 
 test('móvil (Instagram en iPhone): gracias en la tarjeta y WhatsApp solo antes de 2 s, al menos 800 ms después del Lead', async ({ page, context }, testInfo) => {
   test.skip(!isMobileProject(testInfo), 'solo en móvil');
@@ -59,7 +59,7 @@ test('desde "¿Otra duda?" el mensaje termina con "Tengo una duda: "', async ({ 
   await faq.click();
   await fillForm(page);
   await submit(page);
-  const expected = `https://wa.me/34644117740?text=${encodeURIComponent(`${WA_TEXT} Tengo una duda: `)}`;
+  const expected = `https://wa.me/34711525016?text=${encodeURIComponent(`${WA_TEXT} Tengo una duda: `)}`;
   if (isMobileProject(testInfo)) {
     // En móvil la página se va sola a WhatsApp: se comprueba la navegación
     await expect.poll(() => log.navs.map((n) => n.url), { timeout: 4000 }).toEqual([expected]);

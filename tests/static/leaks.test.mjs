@@ -51,7 +51,7 @@ test('index.html: el HTML no lleva ningún wa.me (los de error y gracias los pon
 test('gracias.html: el único enlace externo es el de WhatsApp', () => {
   const ext = anchors(read('gracias.html')).filter((a) => isExternal(a.href) || CONTACT_RE.test(a.href));
   assert.ok(ext.length >= 1, 'tiene el botón de WhatsApp');
-  for (const a of ext) assert.match(a.href, /^https:\/\/wa\.me\/34644117740\b/, a.href);
+  for (const a of ext) assert.match(a.href, /^https:\/\/wa\.me\/34711525016\b/, a.href);
 });
 
 test('legales: solo enlaces externos de referencia (AEPD, ayuda de navegadores y política de Meta)', () => {

@@ -15,7 +15,7 @@ Todo lo que falta por confirmar o facilitar. La web funciona igual mientras tant
 ## Configuración (`src/config/site.ts`)
 
 - [x] **ID del Meta Pixel**: 1162548892864094 (`metaPixelId`). Se carga solo tras aceptar cookies de marketing.
-- [x] **WhatsApp y teléfono**: +34 644 11 77 40 (`site.ts`), confirmado. WhatsApp se abre al enviar el formulario con un mensaje que resume la solicitud; antes de enviar no hay enlaces de WhatsApp.
+- [x] **WhatsApp y teléfono**: +34 711 52 50 16 (`site.ts`), confirmado. WhatsApp se abre al enviar el formulario con un mensaje que resume la solicitud; antes de enviar no hay enlaces de WhatsApp.
 - [x] **Dominio definitivo**: https://www.pomposoypeligroso.com (`url` en `site.ts`; el dominio sin www redirige al www).
 - [x] **URL del Web App de Apps Script**: conectada en `formEndpoint` (`site.ts`). Si vuelves a implementar con una URL nueva, cámbiala ahí.
 - [x] **Email para avisos de leads**: aaswebmarketing@gmail.com (`NOTIFY_EMAIL` en `apps-script/Code.gs`).
